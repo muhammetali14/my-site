@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
         loadBtn.disabled = true;
 
         try {
-            const response = await fetch('https://api.tvmaze.com/shows?page=0');
+            const response = await fetch('movies.json');
             
             if (!response.ok) {
                 throw new Error('Ошибка сервера: ' + response.status);
@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const card = document.createElement('div');
                 card.className = 'movie-card';
                 card.innerHTML = `
-                    <h3>${movie.name}</h3>
+                    <h3>${movie.title}</h3>
                     <p>Рейтинг: ${movie.rating.average || 'Нет данных'}</p>
                     <p>Год: ${movie.premiered ? movie.premiered.split('-')[0] : 'Неизвестно'}</p>
                 `;

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Under the Dome",
+    "rating": { "average": 6.6 },
+    "premiered": "2013-06-24"
+  },
+  {
+    "id": 2,
+    "title": "Person of Interest",
+    "rating": { "average": 8.8 },
+    "premiered": "2011-09-22"
+  },
+  {
+    "id": 3,
+    "title": "Bitten",
+    "rating": { "average": 7.4 },
+    "premiered": "2014-01-11"
+  },
+  {
+    "id": 4,
+    "title": "Arrow",
+    "rating": { "average": 7.4 },
+    "premiered": "2012-10-10"
+  },
+  {
+    "id": 5,
+    "title": "True Detective",
+    "rating": { "average": 8.1 },
+    "premiered": "2014-01-12"
+  },
+  {
+    "id": 6,
+    "title": "The 100",
+    "rating": { "average": 7.7 },
+    "premiered": "2014-03-19"
+  }
+]
