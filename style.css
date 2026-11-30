@@ -82,7 +82,7 @@ footer {
     outline: 3px solid #ffbf47;
 }
 
-/* Мобильная адаптация */
+/* Мобильная адаптация (Media Queries) */
 @media (max-width: 600px) {
     .movie-grid {
         grid-template-columns: 1fr;
