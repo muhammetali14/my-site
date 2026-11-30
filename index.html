@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя визитка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Гелдимухаммедов Мухамметали</h1>
+        <p>Студент РТУ МИРЭА · Группа ИКБО-63-24</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Обо мне</h2>
+            <p>Разработчик Backend на Python. Учусь создавать веб-приложения и API.</p>
+        </section>
+
+        <section class="api-section" aria-labelledby="api-title">
+            <h2 id="api-title">Мои любимые фильмы (Загрузка с API)</h2>
+            
+            <div id="movie-container" class="movie-grid"></div>
+            <p id="loading-text" class="status-text" style="display: none;"> Загрузка данных...</p>
+            <p id="error-text" class="status-text error" style="display: none;"> Ошибка загрузки данных.</p>
+
+            <button id="load-btn" class="btn-primary">Загрузить фильмы</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Гелдимухаммедов М. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
